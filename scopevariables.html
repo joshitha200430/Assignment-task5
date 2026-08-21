@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Examples For var,let,const, Three Types of Sccope</h1>
+    <script>
+
+        //Global Scope
+        var globalvar="I am a Global var";
+        let globallet="I am a Global let";
+        const globalconst="I am a Global Const";
+        console.log(globalvar);
+        console.log(globallet);
+        console.log(globalconst);
+        var name="I am Joshitha"
+        let x=50;
+        const PI=3.14;
+        console.log("The Given Number is" + x);
+        console.log("The value of PI is" + PI);
+        function functionvar(){
+            console.log(name);
+            console.log(x);
+
+        }
+        functionvar();
+
+        //Fuction Scope
+        function functionscopeexample(){
+            var Name="Joshitha";
+            let Dept="computer Science and Engineering";
+            const college="University College of Engineering";
+            console.log(Dept);
+            console.log(college);
+        }
+        functionscopeexample();
+       
+
+        //Block Scope
+
+        {
+            var Institute="SLA";
+            let ID=1092;
+            const year="2026";
+            console.log(ID);
+            console.log(year);
+        }
+            console.log(Institute);
+            console.log(ID);
+
+
+
+    </script>
+</body>
+</html>
